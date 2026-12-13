@@ -1,0 +1,34 @@
+ new Debian package, version 2.0.
+ size 3530870 bytes: control archive=1495 bytes.
+       0 bytes,     0 lines      conffiles
+     354 bytes,     9 lines      control
+    2187 bytes,    52 lines   *  postinst             #!/bin/bash
+     634 bytes,    18 lines   *  postrm               #!/bin/bash
+     359 bytes,    12 lines   *  prerm                #!/bin/bash
+ Package: compare-studio
+ Version: 0.1.0
+ Section: utils
+ Priority: optional
+ Architecture: amd64
+ Maintainer: LuYifei2011 <LuYifei2011@users.noreply.github.com>
+ Homepage: https://github.com/LuYifei2011
+ Depends: systemd
+ Description: Compare NAS folders and files, verify contents, review text and image differences and copy selected files in either direction.
+check passed
+ new Debian package, version 2.0.
+ size 3181530 bytes: control archive=1495 bytes.
+       0 bytes,     0 lines      conffiles
+     354 bytes,     9 lines      control
+    2187 bytes,    52 lines   *  postinst             #!/bin/bash
+     634 bytes,    18 lines   *  postrm               #!/bin/bash
+     359 bytes,    12 lines   *  prerm                #!/bin/bash
+ Package: compare-studio
+ Version: 0.1.0
+ Section: utils
+ Priority: optional
+ Architecture: arm64
+ Maintainer: LuYifei2011 <LuYifei2011@users.noreply.github.com>
+ Homepage: https://github.com/LuYifei2011
+ Depends: systemd
+ Description: Compare NAS folders and files, verify contents, review text and image differences and copy selected files in either direction.
+check passed

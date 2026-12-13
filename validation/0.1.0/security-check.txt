@@ -1,0 +1,9 @@
+found 0 vulnerabilities
+Scanning Linux amd64 source
+No vulnerabilities found.
+Scanning Linux arm64 source
+No vulnerabilities found.
+Scanning packaged binary: compare-studio_0.1.0_amd64.deb
+No vulnerabilities found.
+Scanning packaged binary: compare-studio_0.1.0_arm64.deb
+No vulnerabilities found.

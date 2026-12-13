@@ -1,0 +1,6 @@
+arm64
+2026/12/13 03:13:16 compare-studio 0.1.0 listening on /tmp/app.sock (development=false)
+PASS nonroot uid=65534, socket, production auth, root list and inspect via mock TOS; clean shutdown
+amd64
+2026/12/13 03:13:16 compare-studio 0.1.0 listening on /tmp/app.sock (development=false)
+PASS nonroot uid=65534, socket, production auth, root list and inspect via mock TOS; clean shutdown

@@ -1,0 +1,16 @@
+{
+  "id": "compare-studio",
+  "version": "0.1.0",
+  "name": {
+    "zh-CN": "对照工坊",
+    "en-US": "Compare Studio"
+  },
+  "description": {
+    "zh-CN": "对比 NAS 文件夹与文件，核验内容、查看文本和图片差异，并选择要复制到另一侧的文件。",
+    "en-US": "Compare NAS folders and files, verify contents, review text and image differences and copy selected files in either direction."
+  },
+  "publisher": "LuYifei2011",
+  "email": "LuYifei2011@users.noreply.github.com",
+  "help": "https://github.com/LuYifei2011/tos-compare-studio",
+  "beta": true
+}
